@@ -6,7 +6,9 @@
 -Finish website Content
    -Officer pictures
    -Officer webpages
-
+-Account Log in
+   -OAuth
+   -Custom, database implemented
 
 # Ideas
 

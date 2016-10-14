@@ -9,7 +9,9 @@
 ## Account Log in  
   -OAuth  
   -Custom, database implemented  
-## Attendance Sign in  
+## Attendance Sign in
+## Event Sign up   
+## Event Manager  
   
 # Ideas  
 ## Athletic Page with stats and highlights  

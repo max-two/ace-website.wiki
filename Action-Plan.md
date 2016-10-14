@@ -9,9 +9,11 @@
 ## Account Log in  
   -OAuth  
   -Custom, database implemented  
+## Attendance Sign in  
 # Ideas  
-Athletic Page with stats and highlights
-Button to import all ACE phone numbers to contacts
+## Athletic Page with stats and highlights  
+## Button to import all ACE phone numbers to contacts  
+## Member info pop up  
 # Goals  
 ## Mobile App  
    -Xamerin

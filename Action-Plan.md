@@ -1,14 +1,15 @@
 # To-dos  
--Make website dynamic  
+## -Make website dynamic  
    -PHP  
--Improve security of website  
+## -Improve security of website  
    -Prepared SQL statements  
--Finish website Content  
+## -Finish website Content  
    -Officer pictures  
    -Officer webpages  
--Account Log in  
+## -Account Log in  
    -OAuth  
    -Custom, database implemented  
 # Ideas  
 # Goals  
--Mobile App  
+## -Mobile App  
+   -Xamerin

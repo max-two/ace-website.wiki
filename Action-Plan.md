@@ -16,6 +16,7 @@
 ## Fix Points Needed
 ## Take off metting attendence from manager
 ## Make points checker more intuitive
+## Sanitize user input
 # Ideas  
 ## Athletic Page with stats and highlights  
 ## Button to import all ACE phone numbers to contacts  

@@ -14,7 +14,8 @@
 ## Event Manager  
 ## Make an Auto-Complete w/ only active members
 ## Fix Points Needed
-## take off metting attendence from manager
+## Take off metting attendence from manager
+## Make points checker more intuitive
 # Ideas  
 ## Athletic Page with stats and highlights  
 ## Button to import all ACE phone numbers to contacts  

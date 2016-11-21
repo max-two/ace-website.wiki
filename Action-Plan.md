@@ -22,6 +22,8 @@
 ## Button to import all ACE phone numbers to contacts  
 ## Member info pop up  
 ## Committee Selection App
+## Points viewer/filter
+## Event Promotion Page
 # Goals  
 ## Mobile App  
    -Xamerin
